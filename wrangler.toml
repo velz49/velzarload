@@ -7,12 +7,12 @@ pages_build_output_dir = "public"
 
 [[kv_namespaces]]
 binding = "TOKENS"
-id = "REEMPLAZA_CON_ID_TOKENS"
+id = "fd7184729d874e85b07c8a7252fac514"
 
 [[kv_namespaces]]
 binding = "FLAGS"
-id = "REEMPLAZA_CON_ID_FLAGS"
+id = "f61a49f715094cea8b6090629ff87fc6"
 
 [[kv_namespaces]]
 binding = "SCRIPTS"
-id = "REEMPLAZA_CON_ID_SCRIPTS"
+id = "7f685833c62842d3b3b71a5410b1f528"
