@@ -1,0 +1,18 @@
+name = "velzarload"
+compatibility_date = "2024-09-01"
+pages_build_output_dir = "public"
+
+# Reemplaza los "id" de abajo con los que te devuelva
+# `wrangler kv:namespace create <NOMBRE>` (ver README.md paso 2).
+
+[[kv_namespaces]]
+binding = "TOKENS"
+id = "REEMPLAZA_CON_ID_TOKENS"
+
+[[kv_namespaces]]
+binding = "FLAGS"
+id = "REEMPLAZA_CON_ID_FLAGS"
+
+[[kv_namespaces]]
+binding = "SCRIPTS"
+id = "REEMPLAZA_CON_ID_SCRIPTS"
